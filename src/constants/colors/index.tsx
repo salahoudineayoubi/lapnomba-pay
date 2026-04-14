@@ -1,0 +1,15 @@
+export const PRIMARY = "#2196F3"; // Bleu azur
+export const MAIN_PAGE_BG = "#F5F5F5" 
+export const HEADER_BG = "#FFFFFF"
+export const LIGHT_BLUE = "#00CFFF"; // Bleu turquoise
+export const AUTH_PAGE_BG = "#FFFFFF"
+export const DOT_PASSIVE = "#32CD32" 
+export const BORDER_COLOR = "#F5F5F5" 
+export const NAV_PANEL_BG = "#2196F3"; // Bleu azur
+export const FOOTER_BG = "#FFFFFF" 
+export const INPUT_LABEL_BLUR = "#272626ff" 
+export const CHECKBOX_BORDER_COLOR = "#F5F5F5" 
+export const GRAY_COLOR = "#F5F5F5" 
+export const RADIO_BG = "#F5F5F5" 
+export const CHECK_BG = "#32CD32"
+export const BLACK = "#111"

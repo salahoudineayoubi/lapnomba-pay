@@ -1,6 +1,6 @@
 import { createTheme } from "@mui/material/styles"
-
 import { PRIMARY } from "../colors"
+
 const theme = createTheme({
   palette: {
     primary: {

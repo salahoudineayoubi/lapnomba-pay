@@ -33,27 +33,29 @@ export default function MainLayout({
     <BaseLayout bgColor={bgColor}>
       <ContextProvider>
         <Box sx={styles.contextContainer}>
-          <Box sx={styles.contentAreaContainer}>
-            {HeaderComponent ? <HeaderComponent /> : <></>}
-            <Box
-              sx={(theme) => ({
-                width: "100%",
-                overflow: "auto!important",
-                flex: 1,
-                flexGrow: 1,
-                transition: theme.transitions.create("margin", {
-                  easing: theme.transitions.easing.sharp,
-                  duration: theme.transitions.duration.leavingScreen
-                }),
-                marginLeft: 0,
-                p: 0
-              })}
-            >
-              <Container>{children}</Container>
-            </Box>
-            {FooterComponent ? <FooterComponent /> : <></>}
-          </Box>
-        </Box>
+        <Box sx={styles.contentAreaContainer}>
+
+    {HeaderComponent && <HeaderComponent />}
+
+    <Box
+      sx={(theme) => ({
+        width: "100%",
+        flex: 1,
+        display: "flex",
+        flexDirection: "column",
+        overflow: "auto",
+        transition: theme.transitions.create("margin"),
+      })}
+    >
+      <Container sx={{ flex: 1 }}>
+        {children}
+      </Container>
+    </Box>
+
+      {FooterComponent && <FooterComponent />}
+
+    </Box>
+    </Box>
       </ContextProvider>
     </BaseLayout>
   )

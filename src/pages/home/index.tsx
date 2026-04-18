@@ -1,8 +1,10 @@
-import reacr from "react"
+import { Box } from "@mui/material";
+import Hero from "./sub_components/hero";
 
-
-const HomePage = () => {
-  return <div>Home</div>
+export default function Home() {
+  return (
+    <Box>
+      <Hero />
+    </Box>
+  );
 }
-
-export default HomePage
